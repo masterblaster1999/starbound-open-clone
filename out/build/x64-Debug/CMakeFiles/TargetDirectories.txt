@@ -1,0 +1,3 @@
+C:/Users/et_pj/Downloads/Starbound Open source Clone/out/build/x64-Debug/CMakeFiles/starbound_clone.dir
+C:/Users/et_pj/Downloads/Starbound Open source Clone/out/build/x64-Debug/CMakeFiles/edit_cache.dir
+C:/Users/et_pj/Downloads/Starbound Open source Clone/out/build/x64-Debug/CMakeFiles/rebuild_cache.dir

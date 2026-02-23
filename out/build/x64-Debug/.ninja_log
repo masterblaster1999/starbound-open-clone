@@ -1,0 +1,10 @@
+# ninja log v6
+4	1372	7935356952716540	CMakeFiles/starbound_clone.dir/src/main.cpp.obj	e0447011918c0d8d
+5	1104	7935358434016699	CMakeFiles/starbound_clone.dir/src/gameplay_chunk.cpp.obj	3b7360f0f7ac916e
+978	1387	7935330833804359	starbound_clone.exe	44cb92e2bbb48934
+15	923	7935358434096750	CMakeFiles/starbound_clone.dir/src/surface_tile_adapters.cpp.obj	723686c3a976a057
+21	1070	7935390300450615	CMakeFiles/starbound_clone.dir/src/surface_tile_adapters.cpp.obj	723686c3a976a057
+15	1547	7935391625228415	CMakeFiles/starbound_clone.dir/src/gameplay_chunk_rendering.cpp.obj	d3378a32adf218d0
+5	1142	7935392223910701	CMakeFiles/starbound_clone.dir/src/main.cpp.obj	e0447011918c0d8d
+11	1328	7935392223950703	CMakeFiles/starbound_clone.dir/src/gameplay_chunk.cpp.obj	3b7360f0f7ac916e
+1328	1616	7935392237103380	starbound_clone.exe	934decb350055f6f
